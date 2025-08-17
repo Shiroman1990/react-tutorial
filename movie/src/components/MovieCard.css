@@ -5,9 +5,10 @@
   overflow: hidden;
   margin: 18px;
   transition: transform 0.2s, box-shadow 0.2s;
-  width: 320px;
   display: flex;
   flex-direction: column;
+  position: relative;
+  min-width: 0;
 }
 
 .movie-card:hover {
@@ -31,25 +32,43 @@
 
 .movie-overlay {
   position: absolute;
-  top: 18px;
-  right: 18px;
+  top: 16px;
+  right: 16px;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
 }
 
 .favorite-button {
-  background: #fff;
+  background: linear-gradient(135deg, #ffb347 0%, #ff5252 100%);
   border: none;
-  font-size: 1.7rem;
-  color: #e74c3c;
+  font-size: 1.8rem;
+  color: #fff;
   cursor: pointer;
   border-radius: 50%;
-  box-shadow: 0 2px 8px rgba(231,76,60,0.10);
-  padding: 8px 12px;
-  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 4px 16px rgba(255,82,82,0.13);
+  padding: 10px 15px;
+  transition: background 0.2s, transform 0.2s, color 0.2s;
+  outline: none;
+  border: 2.5px solid #fff;
+  position: relative;
 }
-.favorite-button:hover {
-  background: #ffeaea;
-  transform: scale(1.15);
+.favorite-button:active {
+  transform: scale(0.97);
+}
+.favorite-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ff5252 0%, #ffb347 100%);
+  color: #fffbe7;
+  transform: scale(1.13);
+  box-shadow: 0 6px 20px rgba(255,82,82,0.18);
+}
+.favorite-button:disabled {
+  background: linear-gradient(135deg, #ffe082 0%, #ffb347 100%);
+  color: #ff5252;
+  opacity: 0.85;
+  cursor: not-allowed;
+  border: 2.5px solid #ffb347;
 }
 
 .movie-card h3 {
