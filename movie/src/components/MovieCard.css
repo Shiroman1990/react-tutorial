@@ -1,0 +1,83 @@
+.movie-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12), 0 1.5px 4px rgba(0,0,0,0.10);
+  overflow: hidden;
+  margin: 18px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.movie-card-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+.movie-overlay {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 2;
+}
+
+.favorite-button {
+  background: #fff;
+  border: none;
+  font-size: 1.7rem;
+  color: #e74c3c;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(231,76,60,0.10);
+  padding: 8px 12px;
+  transition: background 0.2s, transform 0.2s;
+}
+.favorite-button:hover {
+  background: #ffeaea;
+  transform: scale(1.15);
+}
+
+.movie-card h3 {
+  margin: 12px 0 4px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+.movie-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #888;
+  text-align: center;
+}
+
+.movie-card p {
+  font-size: 0.98rem;
+  color: #444;
+  text-align: center;
+  margin: 0;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* For overlay positioning */
+.movie-card {
+  position: relative;
+}
