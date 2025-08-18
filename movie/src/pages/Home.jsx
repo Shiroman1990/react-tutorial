@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import MovieCard from "../components/MovieCard";
 import { useState } from "react";
-import { searchMovies, getPupularMovies } from "../Services/Api";
+import { searchMovies, getPupularMovies } from "../services/api";
 import "./Home.css";
 
 function Home() {
